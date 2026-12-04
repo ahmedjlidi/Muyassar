@@ -5,7 +5,8 @@ import { KeyTerms, OutputPanel } from './Document';
 import fee from './examples/fee-reduction.json';
 import interview from './examples/interview-letter.json';
 import renewal from './examples/renewal-form.json';
-import logo from './assets/logo.svg';
+import logo from './assets/muyassar-logo.png';
+import dataLabLogo from './assets/datalab-logo.png';
 
 const examples: { label: string; data: Example }[] = [
   { label: 'Fee reduction', data: fee as Example },
@@ -149,9 +150,7 @@ export default function App() {
       <header className="site-header">
         <div className="shell header-content">
           <a className="logo" href="#" aria-label="Muyassar home">
-            <img src={logo} width={32} height={32} alt="" />
-            <span>Muyassar</span>
-            <span className="arabic logo-arabic" dir="rtl" lang="ar">مُيسَّر</span>
+            <img src={logo} width={1447} height={1087} alt="" />
           </a>
           <a className="source-link" href={codeUrl}>Source code</a>
         </div>
@@ -226,8 +225,18 @@ export default function App() {
         {result && <KeyTerms terms={result.data.glossary} />}
       </main>
 
-      <footer className="site-footer shell">
-        <small>Muyassar · Kuwait University · DATALAB · NAACL 2027 System Demonstrations</small>
+      <footer className="site-footer">
+        <div className="shell footer-content">
+          <a className="footer-brand" href="https://www.datalabku.org/">
+            <img src={dataLabLogo} width={274} height={405} alt="" />
+            <span>DATALAB</span>
+          </a>
+          <nav className="footer-links" aria-label="Footer links">
+            <a href="https://cs.ku.edu.kw/">Kuwait University</a>
+            <a href="https://2027.naacl.org/calls/system_demonstration/">NAACL 2027 System Demonstrations</a>
+            <a href={codeUrl}>Source code</a>
+          </nav>
+        </div>
       </footer>
     </>
   );
