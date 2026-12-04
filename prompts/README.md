@@ -2,11 +2,7 @@
 
 These are the prompt templates used by Muyassar to turn Arabic documents into Easy Read (القراءة المبسطة). The generator combines the Sharjah City for Humanitarian Services (SCHS) writing standards with content-retention rules and five worked examples.
 
-## Framework
-
-![Muyassar framework showing document transcription, planning and writing, verification, conditional correction, and the Easy Read document and editor review plan](assets/framework.png)
-
-OCR transcribes PDF pages and uploaded images. Pasted text and text extracted directly from Word or text files enter at the Arabic text stage. Muyassar splits the text into sections. For each section, a single generation call produces both the plan and the draft. The verifier compares the draft with the source and receives the results of a separate numeric check. The correction call runs only when the verifier reports critical errors. The final document is assembled in source order and the plan is available for editor review.
+See the [project README](../README.md#framework) for the framework diagram and pipeline overview.
 
 ## Navigate the prompts
 
