@@ -16,6 +16,6 @@ The client looks up `VITE_SPACE_ID` at build time. Its default is `AhmedJlidi/mu
 
 ## GitHub Pages
 
-From the repository’s **Settings → Pages**, choose **GitHub Actions** as the source. The workflow builds from `web/` with the repository’s Pages base path and deploys the Pages artifact. Repository variables `VITE_SPACE_ID`, `VITE_PAPER_URL`, and `VITE_PAPER_AUTHORS` configure the public backend and paper metadata. Replace the three evaluation placeholders in `src/App.tsx` when the final values are available.
+From the repository’s **Settings → Pages**, choose **GitHub Actions** as the source. The workflow builds from `web/` with the repository’s Pages base path and deploys the Pages artifact. The repository variable `VITE_SPACE_ID` selects the public backend.
 
 To refresh the bundled examples, run `python scripts/export_web_examples.py` from the backend workspace after updating its saved examples.

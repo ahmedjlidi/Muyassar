@@ -23,8 +23,6 @@ jobs:
         working-directory: web
     env:
       VITE_SPACE_ID: ${{ vars.VITE_SPACE_ID || 'AhmedJlidi/gemini-api-test' }}
-      VITE_PAPER_URL: ${{ vars.VITE_PAPER_URL }}
-      VITE_PAPER_AUTHORS: ${{ vars.VITE_PAPER_AUTHORS }}
       VITE_CODE_URL: ${{ github.server_url }}/${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
