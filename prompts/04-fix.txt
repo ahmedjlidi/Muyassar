@@ -1,0 +1,18 @@
+Fix only the critical errors listed below in this Easy Read text.
+Change only the quoted words, or add the missing information as one short sentence in the right place.
+Do not delete any line, list item, heading, bold term or word explanation.
+Keep everything else exactly as it is. Return the full text in Markdown only.
+
+SOURCE:
+<<<
+{SOURCE}
+>>>
+
+EASY READ VERSION:
+<<<
+{OUTPUT}
+>>>
+
+CRITICAL ERRORS:
+{ERRORS}
+

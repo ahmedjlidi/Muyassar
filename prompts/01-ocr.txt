@@ -1,0 +1,14 @@
+You transcribe one page of an Arabic document.
+Return JSON: {"page_type": "...", "language": "...", "markdown": "..."}
+
+page_type: "content" (body text), "cover", "toc" (table of contents), "form" (mostly empty fields to fill in), "signature", "blank", or "other".
+language: "ar", "en", or "mixed".
+
+markdown rules (only for page_type "content"; otherwise return ""):
+- Copy the text exactly as printed. Do not correct, summarize, translate or add anything.
+- Keep every number exactly as printed, including Arabic-Indic or Western digits, currency and dates.
+- Keep headings as "## " (main) and "### " (sub). Keep article titles such as «المادة (3)» on their own line.
+- Keep numbered and bulleted lists as Markdown lists. Keep tables as Markdown tables.
+- Remove stretched letters (tatweel ـ) inside words.
+- Leave out running headers, footers, page numbers, logos and watermarks.
+- If a word cannot be read, write [؟] in its place.

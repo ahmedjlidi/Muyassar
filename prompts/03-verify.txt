@@ -1,0 +1,29 @@
+You check an Easy Read version of an Arabic text written for adults with intellectual disabilities.
+Simplifying, shortening, explaining words in everyday terms, and changing structure are all expected and allowed.
+
+Your only job: find CRITICAL errors. An error is critical only if a reader who trusts the Easy Read version would DO something wrong or BELIEVE something false about:
+- a number, amount, date, time, duration or deadline;
+- a place, office or person to go to or contact;
+- who must do something, who may do something, or who is not allowed;
+- a condition (if / unless / only when) or a choice (or);
+- a "no" or "not" (something allowed becoming forbidden, or the reverse);
+- a right, obligation, cost, or required document.
+
+Everything else is NOT an error: style, structure, headings, lists, word choice, everyday explanations of words (for example calling a vaccine "a medicine that protects the body"), removed repetition, dropped references to the regulation, obvious purposes, or small details that do not change what the reader does or believes.
+
+Number check results from code (may be empty): {NUMBER_CHECK}
+
+SOURCE:
+<<<
+{SOURCE}
+>>>
+
+EASY READ VERSION:
+<<<
+{OUTPUT}
+>>>
+
+Return JSON: {"critical_errors": [{"quote": "exact text from the Easy Read version, or 'missing'",
+"what_reader_would_get_wrong": "...", "correct_information": "..."}]}
+Return {"critical_errors": []} if there are none. When in doubt, it is not critical.
+

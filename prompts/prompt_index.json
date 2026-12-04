@@ -1,0 +1,35 @@
+{
+  "space": "AhmedJlidi/gemini-api-test",
+  "revision": "86fdf1f86870fd8bddec7d1664e4a7818a21b8a7",
+  "source_path": "muyassar_core.py",
+  "prompts": [
+    {
+      "stage": "ocr",
+      "file": "01-ocr.txt",
+      "source_constant": "OCR_PROMPT",
+      "frozen_v9": false,
+      "sha256": "0e02761a41c977b82ad0f8165ce8fa03f1e28486d2fad6f6bc562c62513fd258"
+    },
+    {
+      "stage": "generate",
+      "file": "02-generate.txt",
+      "source_constant": "GENERATOR_PROMPT",
+      "frozen_v9": true,
+      "sha256": "be43b31c58c075311775068ad7ca8c4d9f8be5d9b69dd190594bc195ff1ebb46"
+    },
+    {
+      "stage": "verify",
+      "file": "03-verify.txt",
+      "source_constant": "VERIFIER_PROMPT",
+      "frozen_v9": true,
+      "sha256": "799bb92a252928493716508f6df82ac22ac6e7ea93ed794543a668bae7d048fe"
+    },
+    {
+      "stage": "fix",
+      "file": "04-fix.txt",
+      "source_constant": "FIX_PROMPT",
+      "frozen_v9": true,
+      "sha256": "d8f4699faf493eba8a14d73ad8b9445b6f5571b9e86d28e438d9190a31079901"
+    }
+  ]
+}
