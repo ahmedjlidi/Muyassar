@@ -152,14 +152,13 @@ export default function App() {
           <a className="logo" href="#" aria-label="Muyassar home">
             <img src={logo} width={1447} height={1087} alt="" />
           </a>
-          <a className="source-link" href={codeUrl}>Source code</a>
         </div>
       </header>
 
       <main className="shell" id="tool" tabIndex={-1}>
         <div className="page-title">
           <h1>Arabic Easy Read for official documents</h1>
-          <p>Rewrites official Arabic text into Easy Read Arabic following the SCHS standard, and checks the output against the source.</p>
+          <p>Turn official Arabic documents into text anyone can understand.</p>
         </div>
 
         <div className="workspace">
@@ -175,7 +174,7 @@ export default function App() {
             <div className="input-body">
               {mode === 'text' ? (
                 <textarea className="source-text arabic" lang="ar" dir="rtl" aria-label="Arabic source text"
-                  placeholder="الصق نص المستند هنا…" rows={12} value={text} disabled={busy}
+                  placeholder="Paste text here" rows={12} value={text} disabled={busy}
                   onChange={event => setText(event.target.value)} />
               ) : (
                 <div className="upload">
@@ -233,7 +232,6 @@ export default function App() {
           </a>
           <nav className="footer-links" aria-label="Footer links">
             <a href="https://cs.ku.edu.kw/">Kuwait University</a>
-            <a href="https://2027.naacl.org/calls/system_demonstration/">NAACL 2027 System Demonstrations</a>
             <a href={codeUrl}>Source code</a>
           </nav>
         </div>

@@ -51,7 +51,6 @@ button:disabled:not([aria-pressed='true']) { opacity: .62; }
 .header-content { height: 63px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .logo { display: block; width: 140px; height: 46px; flex: none; overflow: hidden; }
 .logo img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.33); }
-.source-link { color: var(--color-primary); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
 
 main { flex: 1; }
 .page-title { margin: 32px 0 24px; }
